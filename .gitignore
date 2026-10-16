@@ -50,3 +50,5 @@ docs/RELEASE-ANDROID.md
 # 誤って repo ルートで npm を実行したときの取り違え防止（本体は app-rn/ 側にある）
 node_modules/
 
+# 面接準備用のアプリカード（個人の学習メモ。公開リポジトリに含める理由がない）
+/app-card.md
